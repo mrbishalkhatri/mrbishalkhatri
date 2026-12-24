@@ -14,11 +14,6 @@
 </p>
 
 <p align="center">
-  <img src="./code-rain.gif" width="320" alt="Original grayscale animation of code characters raining down" />
-  <img src="./code-rain.gif" width="320" alt="Original grayscale animation of code characters raining down" />
-</p>
-
-<p align="center">
   <img src="https://img.shields.io/github/followers/mrbishalkhatri?label=GitHub%20followers&style=flat-square" alt="GitHub followers" />
   <img src="https://komarev.com/ghpvc/?username=mrbishalkhatri&label=Profile%20views&color=0e75b6&style=flat-square" alt="Profile views" />
 </p>
@@ -86,7 +81,12 @@
 
 ## Connect with me
 
-**Portfolio:** [mrbishalkhatri.github.io](https://mrbishalkhatri.github.io) · **LinkedIn:** [Bishal Khatri](https://www.linkedin.com/in/qa-bishal-khatri) · **X:** [@Itsbishalkhatri](https://x.com/Itsbishalkhatri) · **Email:** [bishalkhatri.co@gmail.com](mailto:bishalkhatri.co@gmail.com)
+<p align="center">
+  <a href="https://mrbishalkhatri.github.io"><img src="https://img.shields.io/badge/Portfolio-Visit-4285F4?style=for-the-badge&logo=googlechrome&logoColor=white" alt="Visit portfolio" /></a>
+  <a href="https://www.linkedin.com/in/qa-bishal-khatri"><img src="https://img.shields.io/badge/LinkedIn-Connect-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white" alt="Connect on LinkedIn" /></a>
+  <a href="https://x.com/Itsbishalkhatri"><img src="https://img.shields.io/badge/X-Follow-000000?style=for-the-badge&logo=x&logoColor=white" alt="Follow on X" /></a>
+  <a href="mailto:bishalkhatri.co@gmail.com"><img src="https://img.shields.io/badge/Email-Contact-EA4335?style=for-the-badge&logo=gmail&logoColor=white" alt="Send an email" /></a>
+</p>
 
 ## Support
 
@@ -96,8 +96,4 @@
 
 <p align="center">
   <img src="./nothing-but-code.gif" width="480" alt="Animated terminal showing a nothing but code message" />
-</p>
-
-<p align="center">
-  <img src="./UbFo-unscreen.gif" width="180" alt="Animated profile graphic" />
 </p>
