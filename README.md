@@ -1,7 +1,10 @@
-<h1 align="center">Bishal Khatri 👋</h1>
+<p align="center">
+  <img src="https://64.media.tumblr.com/83928a1806eea0bf918c0dff130c9dbc/tumblr_na39k233Xy1r83cqho1_400.gifv" width="180" alt="Animated legacy header logo" />
+  <img src="https://64.media.tumblr.com/83928a1806eea0bf918c0dff130c9dbc/tumblr_na39k233Xy1r83cqho1_400.gifv" width="180" alt="Animated legacy header logo" />
+</p>
 
-<p align="center"><strong>Quality Assurance Specialist · Software Quality · Test Automation</strong><br>
-Building reliable products through thoughtful testing, clear communication, and continuous improvement.</p>
+<h1 align="center">Hi 👋, I'm Bishal Khatri</h1>
+<h3 align="center">Quality Assurance Enthusiast 🧪🚀</h3>
 
 <p align="center">
   <a href="https://mrbishalkhatri.github.io"><img src="https://img.shields.io/badge/Portfolio-Visit-4285F4?style=for-the-badge&logo=googlechrome&logoColor=white" alt="Visit portfolio" /></a>
@@ -26,21 +29,23 @@ Building reliable products through thoughtful testing, clear communication, and 
 
 <img align="right" width="340" src="./68747470733a2f2f696d616765732e73717561726573706163652d63646e2e636f6d2f636f6e74656e742f76312f3537363966633430316236333162616231616464623261622f313534313538303631313632342d5445363451474b524a4738535741495553374e532f6b.gif" alt="Animated illustration of a developer working at a computer" />
 
-I'm a Quality Assurance Specialist at **Tulips Technologies Pvt. Ltd.**, spearheading QA initiatives for **KTMRUSH**. I care about making software dependable, usable, and easier to improve.
-
-- **At work:** QA planning, test case design, defect tracking, and quality practices
-- **Currently learning:** CI/CD, advanced test automation, and cloud-based testing
-- **Interested in:** open-source testing tools and practical QA methods
-- **Ask me about:** test design, bug reports, and test documentation
+- 🔭 Spearheading quality assurance initiatives for **KTMRUSH**
+- 💼 Working as a Quality Assurance Specialist at **Tulips Technologies Pvt. Ltd.**
+- 🌱 I’m currently learning **Continuous Integration/Continuous Deployment (CI/CD) pipelines. Advanced test automation frameworks (e.g., Selenium, Appium). Cloud-based testing solutions.**
+- 🏗️ Let's Build Together! **Whether you're an individual looking for a personal website, a freelancer seeking to showcase your work, or a company in need of a robust digital solution, I'm here to help. Let's discuss your project and bring your vision to life!**
+- 👯 I’m looking to collaborate on **Open-source testing frameworks. Innovative QA methodologies. Projects promoting software quality and reliability.**
+- 🤝 I’m looking for help with **Implementing effective test automation strategies. Enhancing performance testing practices. Staying updated on the latest QA tools and techniques.**
+- 💬 Ask me about **Best practices in test case design. Strategies for efficient bug tracking and reporting. Tips for creating comprehensive test documentation.**
+- 📫 Reach me at [bishalkhatri.co@gmail.com](mailto:bishalkhatri.co@gmail.com), [LinkedIn](https://www.linkedin.com/in/qa-bishal-khatri), or [X](https://x.com/Itsbishalkhatri).
+- ⚡ Fun fact: **I can find a bug in anything—software or the matrix! 🐛💻**
 
 <br clear="right" />
 
 ## Featured experience
 
-- **Quality assurance:** Leading QA initiatives for KTMRUSH and helping teams ship with confidence.
-- **Test strategy:** Applying test case design, bug tracking, and documentation; growing skills in Selenium, Playwright, Appium, and performance testing.
-- **Product development:** Developed an e-commerce platform with React, Node.js, and MySQL, reporting a **20% increase in user engagement**.
-- **Portfolio:** Built a website to showcase my work — [visit the live site](https://mrbishalkhatri.github.io) or [view its source](https://github.com/mrbishalkhatri/mrbishalkhatri.github.io).
+- 🛠️ I’m looking to create **Digital Products & Websites — E-Commerce Platform (React, Node.js, MySQL)**
+- 🤖 I've developed **a scalable e-commerce platform with React frontend and Node.js backend, achieving a 20% increase in user engagement. Portfolio Website (HTML, CSS, JavaScript)**
+- 📦 This very website! Built from scratch to showcase my skills and projects. [Click here](https://mrbishalkhatri.github.io) to explore.
 
 ## Languages and tools
 
@@ -79,9 +84,7 @@ I'm a Quality Assurance Specialist at **Tulips Technologies Pvt. Ltd.**, spearhe
   <img height="165" src="https://github-readme-stats.vercel.app/api/top-langs/?username=mrbishalkhatri&layout=compact&theme=transparent&hide_border=true" alt="Most-used languages in public repositories" />
 </p>
 
-## Let's connect
-
-Whether it's test automation, QA strategy, or building a more reliable product, I'd be glad to connect.
+## Connect with me
 
 **Portfolio:** [mrbishalkhatri.github.io](https://mrbishalkhatri.github.io) · **LinkedIn:** [Bishal Khatri](https://www.linkedin.com/in/qa-bishal-khatri) · **X:** [@Itsbishalkhatri](https://x.com/Itsbishalkhatri) · **Email:** [bishalkhatri.co@gmail.com](mailto:bishalkhatri.co@gmail.com)
 
