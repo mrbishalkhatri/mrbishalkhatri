@@ -73,7 +73,7 @@
 </p>
 
 <p align="center">
-  <img src="./UbFo-unscreen.gif" width="300" alt="Animated profile graphic" />
+  <img src="./nothing-but-code.gif" width="480" alt="Animated terminal showing a nothing but code message" />
 </p>
 
 <h3 align="left">Connect with me:</h3>
