@@ -8,6 +8,11 @@
 
 I work as a Quality Assurance Specialist at **Tulips Technologies Pvt. Ltd.** and lead quality assurance initiatives for **KTMRUSH**.
 
+<p align="center">
+  <img src="./68747470733a2f2f696d616765732e73717561726573706163652d63646e2e636f6d2f636f6e74656e742f76312f3537363966633430316236333162616231616464623261622f313534313538303631313632342d5445363451474b524a4738535741495553374e532f6b.gif" width="360" alt="Animated QA developer illustration" />
+  <img src="./UbFo-unscreen.gif" width="300" alt="Animated profile graphic" />
+</p>
+
 ---
 
 ## About me
@@ -72,9 +77,19 @@ I work as a Quality Assurance Specialist at **Tulips Technologies Pvt. Ltd.** an
 
 ## Let's connect
 
-- Portfolio: [mrbishalkhatri.github.io](https://mrbishalkhatri.github.io)
-- LinkedIn: [linkedin.com/in/qa-bishal-khatri](https://www.linkedin.com/in/qa-bishal-khatri)
-- X: [@Itsbishalkhatri](https://x.com/Itsbishalkhatri)
-- Email: [bishalkhatri.co@gmail.com](mailto:bishalkhatri.co@gmail.com)
+<p align="center">
+  <a href="https://mrbishalkhatri.github.io">
+    <img src="https://img.shields.io/badge/Portfolio-Visit-4285F4?style=for-the-badge&logo=googlechrome&logoColor=white" alt="Portfolio" />
+  </a>
+  <a href="https://www.linkedin.com/in/qa-bishal-khatri">
+    <img src="https://img.shields.io/badge/LinkedIn-Connect-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white" alt="LinkedIn" />
+  </a>
+  <a href="https://x.com/Itsbishalkhatri">
+    <img src="https://img.shields.io/badge/X-Follow-000000?style=for-the-badge&logo=x&logoColor=white" alt="X" />
+  </a>
+  <a href="mailto:bishalkhatri.co@gmail.com">
+    <img src="https://img.shields.io/badge/Email-Contact-EA4335?style=for-the-badge&logo=gmail&logoColor=white" alt="Email" />
+  </a>
+</p>
 
 I'm always happy to discuss test automation, QA strategy, software quality, or ways to improve testing and delivery workflows.
