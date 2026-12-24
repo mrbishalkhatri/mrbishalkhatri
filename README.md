@@ -11,6 +11,11 @@ Building reliable products through thoughtful testing, clear communication, and 
 </p>
 
 <p align="center">
+  <img src="./code-rain.gif" width="320" alt="Original grayscale animation of code characters raining down" />
+  <img src="./code-rain.gif" width="320" alt="Original grayscale animation of code characters raining down" />
+</p>
+
+<p align="center">
   <img src="https://img.shields.io/github/followers/mrbishalkhatri?label=GitHub%20followers&style=flat-square" alt="GitHub followers" />
   <img src="https://komarev.com/ghpvc/?username=mrbishalkhatri&label=Profile%20views&color=0e75b6&style=flat-square" alt="Profile views" />
 </p>
